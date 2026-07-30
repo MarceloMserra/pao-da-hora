@@ -1,0 +1,25 @@
+# Deploy da landing Pão da Hora no Netlify.
+# Se você arrastar a pasta "site" no Netlify Drop, ou apontar o publish dir
+# para esta pasta, já funciona. Site 100% estático, sem build.
+
+[build]
+  publish = "."
+  command = ""
+
+[[headers]]
+  for = "/*"
+  [headers.values]
+    X-Content-Type-Options = "nosniff"
+    X-Frame-Options = "SAMEORIGIN"
+    Referrer-Policy = "strict-origin-when-cross-origin"
+
+# cache longo pros assets estáticos
+[[headers]]
+  for = "/assets/*"
+  [headers.values]
+    Cache-Control = "public, max-age=31536000, immutable"
+
+[[headers]]
+  for = "/js/*"
+  [headers.values]
+    Cache-Control = "public, max-age=604800"

@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#0d0906" />
+
+  <title>Pão da Hora — Padaria & Pizzaria em Sobradinho | Peça no WhatsApp</title>
+  <meta name="description" content="Padaria e pizzaria em Sobradinho-DF. Pizza feita na hora, prato caseiro no capricho, tortas, salgados e café. Faça seu pedido pelo WhatsApp." />
+
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Pão da Hora — Sabor que não sai de moda" />
+  <meta property="og:description" content="Pizza, prato feito, tortas e salgados feitos na hora em Sobradinho-DF. Peça pelo WhatsApp." />
+  <meta property="og:image" content="assets/img/og-image.jpg" />
+  <meta property="og:locale" content="pt_BR" />
+  <meta name="twitter:card" content="summary_large_image" />
+
+  <link rel="icon" type="image/png" href="assets/img/logo.png" />
+  <link rel="apple-touch-icon" href="assets/img/logo.png" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,500&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="css/styles.css" />
+  <noscript><style>.reveal{opacity:1!important;transform:none!important}</style></noscript>
+</head>
+<body>
+
+  <!-- ===== SVG oculto: filtro liquid glass + ícones de traço ===== -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+    <defs>
+      <filter id="liquid" x="-20%" y="-20%" width="140%" height="140%">
+        <feTurbulence type="fractalNoise" baseFrequency="0.012 0.016" numOctaves="2" seed="7" result="n">
+          <animate attributeName="baseFrequency" dur="26s" values="0.012 0.016; 0.016 0.012; 0.012 0.016" repeatCount="indefinite" />
+        </feTurbulence>
+        <feGaussianBlur in="n" stdDeviation="1.4" result="nb" />
+        <feDisplacementMap in="SourceGraphic" in2="nb" scale="26" xChannelSelector="R" yChannelSelector="G" />
+      </filter>
+
+      <symbol id="i-wa" viewBox="0 0 24 24"><path fill="currentColor" d="M17.47 14.38c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.96-.94 1.16-.17.2-.35.22-.64.08-.3-.15-1.26-.47-2.39-1.48-.89-.79-1.48-1.76-1.66-2.06-.17-.3-.02-.46.13-.6.13-.14.3-.35.44-.52.15-.18.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.61-.92-2.21-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37s-1.04 1.02-1.04 2.48 1.06 2.88 1.21 3.07c.15.2 2.1 3.2 5.08 4.49.71.3 1.26.49 1.69.62.71.23 1.36.2 1.87.12.57-.09 1.76-.72 2-1.41.25-.7.25-1.29.18-1.41-.07-.13-.27-.2-.57-.35M12.05 21.8h-.01a9.87 9.87 0 0 1-5.03-1.38l-.36-.21-3.74.98 1-3.65-.24-.37a9.86 9.86 0 0 1-1.51-5.26c0-5.45 4.44-9.88 9.89-9.88 2.64 0 5.12 1.03 6.99 2.9a9.83 9.83 0 0 1 2.89 6.99c0 5.45-4.43 9.88-9.88 9.88M20.52 3.45A11.78 11.78 0 0 0 12.04 0C5.46 0 .1 5.33.1 11.89c0 2.1.55 4.14 1.6 5.95L0 24l6.34-1.65a11.9 11.9 0 0 0 5.7 1.45h.01c6.58 0 11.95-5.34 11.95-11.89 0-3.18-1.24-6.17-3.49-8.42"/></symbol>
+      <symbol id="i-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+      <symbol id="i-down" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M6 13l6 6 6-6"/></symbol>
+      <symbol id="i-pin" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></symbol>
+      <symbol id="i-phone" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.8 19.8 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.1 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.9.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92Z"/></symbol>
+      <symbol id="i-clock" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></symbol>
+      <symbol id="i-ig" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="3.6"/><path d="M17.5 6.5h.01"/></symbol>
+      <symbol id="i-flame" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M8.5 14.5A2.5 2.5 0 0 0 11 12c0-1.38-.5-2-1-3-1.07-2.14-.22-4.05 2-6 .5 2.5 2 4.9 4 6.5 2 1.6 3 3.5 3 5.5a7 7 0 1 1-14 0c0-1.15.43-2.29 1-3a2.5 2.5 0 0 0 2.5 2.5Z"/></symbol>
+      <symbol id="i-chat" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5Z"/></symbol>
+      <symbol id="i-heart" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78L12 21.23l8.84-8.84a5.5 5.5 0 0 0 0-7.78Z"/></symbol>
+      <symbol id="i-star" viewBox="0 0 24 24" fill="currentColor"><path d="m12 2 3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14l-5-4.87 6.91-1.01Z"/></symbol>
+    </defs>
+  </svg>
+
+  <!-- ===================== HEADER ===================== -->
+  <header class="nav" id="nav">
+    <div class="nav-inner glass">
+      <a href="#top" class="nav-brand" aria-label="Pão da Hora — início">
+        <img src="assets/img/logo.png" alt="Pão da Hora" />
+      </a>
+      <nav class="nav-links" aria-label="Navegação">
+        <a href="#cardapio">Cardápio</a>
+        <a href="#casa">A casa</a>
+        <a href="#local">Onde estamos</a>
+      </nav>
+      <a class="btn btn-wa js-wa" data-ctx="nav" href="#">
+        <svg class="ic"><use href="#i-wa"/></svg><span>Pedir no WhatsApp</span>
+      </a>
+    </div>
+  </header>
+
+  <!-- ===================== HERO ===================== -->
+  <section class="hero" id="top">
+    <div class="hero-bg" id="heroBg"></div>
+    <div class="hero-scrim"></div>
+
+    <div class="hero-content">
+      <p class="eyebrow reveal">Padaria · Pizzaria · Sobradinho — DF</p>
+      <h1 class="hero-title reveal">
+        Pão, pizza e aquele<br><em>sabor que não sai de moda</em>
+      </h1>
+      <p class="hero-lead reveal">
+        Pizza feita na hora, prato caseiro no capricho, tortas, salgados quentinhos
+        e café passado na hora. Bateu a fome em Sobradinho? A gente resolve.
+      </p>
+      <div class="hero-actions reveal">
+        <a class="btn btn-wa btn-lg js-wa" data-ctx="hero" href="#">
+          <svg class="ic"><use href="#i-wa"/></svg><span>Fazer meu pedido</span>
+        </a>
+        <a class="btn btn-glass btn-lg" href="#cardapio">
+          <span>Ver o cardápio</span><svg class="ic"><use href="#i-arrow"/></svg>
+        </a>
+      </div>
+      <div class="hero-meta reveal">
+        <span class="stars" aria-label="Bem avaliado">
+          <svg class="ic"><use href="#i-star"/></svg><svg class="ic"><use href="#i-star"/></svg><svg class="ic"><use href="#i-star"/></svg><svg class="ic"><use href="#i-star"/></svg><svg class="ic"><use href="#i-star"/></svg>
+        </span>
+        <span class="hero-meta-sep"></span>
+        <span><svg class="ic"><use href="#i-pin"/></svg> Quadra 04, Loja 2,5 — Sobradinho</span>
+      </div>
+    </div>
+
+    <a href="#cardapio" class="hero-scroll" aria-label="Rolar para o cardápio">
+      <svg class="ic"><use href="#i-down"/></svg>
+    </a>
+  </section>
+
+  <!-- ===================== CARDÁPIO / VITRINE ===================== -->
+  <section class="section" id="cardapio">
+    <header class="sec-head reveal">
+      <span class="eyebrow">O cardápio</span>
+      <h2>Direto da vitrine</h2>
+      <p>Uma amostra do que sai quentinho todo dia. Escolheu, é só chamar no
+        WhatsApp que a gente monta o seu pedido.</p>
+    </header>
+
+    <div class="showcase">
+      <article class="dish reveal">
+        <div class="dish-photo"><img src="assets/img/pizza-parede.jpg" alt="Pizza salgada" loading="lazy" /></div>
+        <div class="dish-glass glass">
+          <h3>Pizzas salgadas</h3>
+          <p>Massa artesanal, borda no ponto e recheio sem economia — do calabresa ao especial da casa.</p>
+          <a class="dish-cta js-wa" data-ctx="pizza_salgada" href="#">Pedir no WhatsApp <svg class="ic"><use href="#i-arrow"/></svg></a>
+        </div>
+      </article>
+
+      <article class="dish reveal">
+        <div class="dish-photo"><img src="assets/img/pizza-doce.jpg" alt="Pizza doce de morango com chocolate" loading="lazy" /></div>
+        <div class="dish-glass glass">
+          <h3>Pizzas doces</h3>
+          <p>Chocolate cremoso, morango de verdade e leite ninho. A sobremesa que vira paixão.</p>
+          <a class="dish-cta js-wa" data-ctx="pizza_doce" href="#">Pedir no WhatsApp <svg class="ic"><use href="#i-arrow"/></svg></a>
+        </div>
+      </article>
+
+      <article class="dish reveal">
+        <div class="dish-photo"><img src="assets/img/prato-feito.jpg" alt="Prato feito caseiro" loading="lazy" /></div>
+        <div class="dish-glass glass">
+          <h3>Prato feito</h3>
+          <p>Comida caseira de verdade: carne no capricho, arroz, tropeiro, salada e fritas.</p>
+          <a class="dish-cta js-wa" data-ctx="prato_feito" href="#">Pedir no WhatsApp <svg class="ic"><use href="#i-arrow"/></svg></a>
+        </div>
+      </article>
+
+      <article class="dish reveal">
+        <div class="dish-photo"><img src="assets/img/tortas.jpg" alt="Torta de morango" loading="lazy" /></div>
+        <div class="dish-glass glass">
+          <h3>Tortas & bolos</h3>
+          <p>Pra comemorar ou só adoçar o dia. As melhores tortas da região saem daqui.</p>
+          <a class="dish-cta js-wa" data-ctx="tortas" href="#">Encomendar <svg class="ic"><use href="#i-arrow"/></svg></a>
+        </div>
+      </article>
+
+      <article class="dish reveal">
+        <div class="dish-photo"><img src="assets/img/salgados.jpg" alt="Salgados e porções" loading="lazy" /></div>
+        <div class="dish-glass glass">
+          <h3>Salgados & porções</h3>
+          <p>Coxinha, enroladinho, empada e aquela porção de batata frita crocante pra dividir.</p>
+          <a class="dish-cta js-wa" data-ctx="salgados" href="#">Pedir no WhatsApp <svg class="ic"><use href="#i-arrow"/></svg></a>
+        </div>
+      </article>
+
+      <article class="dish reveal">
+        <div class="dish-photo"><img src="assets/img/cafe.jpg" alt="Café da manhã com torradas" loading="lazy" /></div>
+        <div class="dish-glass glass">
+          <h3>Café da manhã</h3>
+          <p>Pão quentinho, torrada na manteiga e café passado na hora pra começar bem o dia.</p>
+          <a class="dish-cta js-wa" data-ctx="cafe" href="#">Pedir no WhatsApp <svg class="ic"><use href="#i-arrow"/></svg></a>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- ===================== SIGNATURE SPLIT ===================== -->
+  <section class="split" id="casa">
+    <div class="split-media reveal">
+      <img src="assets/img/pizza-doce.jpg" alt="Pizza doce de morango com chocolate" loading="lazy" />
+      <span class="split-tag glass">Mais pedida da casa</span>
+    </div>
+    <div class="split-text reveal">
+      <span class="eyebrow">A casa</span>
+      <h2>A doce que virou febre em Sobradinho</h2>
+      <p>Chocolate derretendo, morango fresco e leite ninho por cima de uma massa
+        que a gente abre na hora. É a sobremesa que faz a mesa toda pedir mais um pedaço —
+        e o motivo de tanta gente voltar.</p>
+      <ul class="split-list">
+        <li><svg class="ic"><use href="#i-flame"/></svg> Assada na hora do pedido</li>
+        <li><svg class="ic"><use href="#i-heart"/></svg> Receita da casa, sem atalho</li>
+        <li><svg class="ic"><use href="#i-star"/></svg> A preferida de quem já provou</li>
+      </ul>
+      <a class="btn btn-wa btn-lg js-wa" data-ctx="signature" href="#">
+        <svg class="ic"><use href="#i-wa"/></svg><span>Quero provar</span>
+      </a>
+    </div>
+  </section>
+
+  <!-- ===================== DIFERENCIAIS ===================== -->
+  <section class="section">
+    <header class="sec-head reveal">
+      <span class="eyebrow">Por que todo mundo volta</span>
+      <h2>Feito com fome de agradar</h2>
+    </header>
+    <div class="perks">
+      <div class="perk glass reveal"><svg class="ic ic-lg"><use href="#i-flame"/></svg><h3>Sempre fresquinho</h3><p>Sai do forno na hora do pedido. Nada parado esperando.</p></div>
+      <div class="perk glass reveal"><svg class="ic ic-lg"><use href="#i-pin"/></svg><h3>Do ladinho</h3><p>No coração de Sobradinho, fácil de achar e rápido de buscar.</p></div>
+      <div class="perk glass reveal"><svg class="ic ic-lg"><use href="#i-chat"/></svg><h3>Pedido sem enrolação</h3><p>Você chama no WhatsApp e a gente resolve. Simples assim.</p></div>
+      <div class="perk glass reveal"><svg class="ic ic-lg"><use href="#i-heart"/></svg><h3>Feito com carinho</h3><p>Receita de casa, tempero de família. O sabor que não sai de moda.</p></div>
+    </div>
+  </section>
+
+  <!-- ===================== CTA BAND ===================== -->
+  <section class="band">
+    <div class="band-bg"></div>
+    <div class="band-scrim"></div>
+    <div class="band-glass glass reveal">
+      <h2>Deu fome agora?</h2>
+      <p>Chama a gente no WhatsApp. Resposta rápida e o pedido saindo quentinho.</p>
+      <a class="btn btn-wa btn-lg js-wa" data-ctx="band" href="#">
+        <svg class="ic"><use href="#i-wa"/></svg><span>Chamar no WhatsApp</span>
+      </a>
+    </div>
+  </section>
+
+  <!-- ===================== LOCAL ===================== -->
+  <section class="section" id="local">
+    <div class="local">
+      <div class="local-info reveal">
+        <span class="eyebrow">Onde a gente tá</span>
+        <h2>Passa aqui — ou peça pra buscar</h2>
+        <ul class="contacts">
+          <li><span class="c-ic glass"><svg class="ic"><use href="#i-pin"/></svg></span><div><strong>Endereço</strong>Quadra 04, Loja 2,5 — Sobradinho, Brasília — DF</div></li>
+          <li><span class="c-ic glass"><svg class="ic"><use href="#i-wa"/></svg></span><div><strong>WhatsApp</strong><a class="js-wa" data-ctx="local" href="#">(61) 98561-2324</a></div></li>
+          <li><span class="c-ic glass"><svg class="ic"><use href="#i-phone"/></svg></span><div><strong>Telefone</strong><a href="tel:+556134837179">(61) 3483-7179</a></div></li>
+          <li><span class="c-ic glass"><svg class="ic"><use href="#i-clock"/></svg></span><div><strong>Horário</strong>Todos os dias — confirme pelo WhatsApp</div></li>
+          <li><span class="c-ic glass"><svg class="ic"><use href="#i-ig"/></svg></span><div><strong>Instagram</strong><a href="https://www.instagram.com/paodahorasobradinho/" target="_blank" rel="noopener">@paodahorasobradinho</a></div></li>
+        </ul>
+        <a class="btn btn-wa btn-lg js-wa" data-ctx="local_cta" href="#">
+          <svg class="ic"><use href="#i-wa"/></svg><span>Fazer pedido agora</span>
+        </a>
+      </div>
+      <div class="local-map reveal glass">
+        <iframe title="Localização Pão da Hora em Sobradinho"
+          src="https://www.google.com/maps?q=P%C3%A3o%20da%20Hora%20Sobradinho%20Quadra%204%20Loja%202%20Sobradinho%20Bras%C3%ADlia%20DF&output=embed"
+          loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== FOOTER ===================== -->
+  <footer class="foot">
+    <img src="assets/img/logo.png" alt="Pão da Hora" class="foot-logo" />
+    <p class="foot-tag">Sabor que não sai de moda — Sobradinho, DF</p>
+    <div class="foot-links">
+      <a href="https://www.instagram.com/paodahorasobradinho/" target="_blank" rel="noopener">Instagram</a>
+      <a class="js-wa" data-ctx="footer" href="#">WhatsApp</a>
+      <a href="#top">Voltar ao topo</a>
+    </div>
+    <p class="foot-copy">© <span id="year"></span> Pão da Hora · Todos os direitos reservados</p>
+  </footer>
+
+  <!-- FAB -->
+  <a class="fab js-wa" data-ctx="fab" href="#" aria-label="Pedir no WhatsApp">
+    <svg class="ic"><use href="#i-wa"/></svg><span>Pedir no zap</span>
+  </a>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
